@@ -1,0 +1,418 @@
+method,fpr,tpr
+Staircase 1-1,0.0,0.0
+Staircase 1-1,0.0,0.01
+Staircase 1-1,0.0,0.37
+Staircase 1-1,0.01,0.37
+Staircase 1-1,0.01,0.45
+Staircase 1-1,0.02,0.45
+Staircase 1-1,0.02,0.46
+Staircase 1-1,0.03,0.46
+Staircase 1-1,0.03,0.51
+Staircase 1-1,0.03,0.53
+Staircase 1-1,0.03,0.56
+Staircase 1-1,0.05,0.56
+Staircase 1-1,0.05,0.57
+Staircase 1-1,0.07,0.57
+Staircase 1-1,0.07,0.59
+Staircase 1-1,0.08,0.6
+Staircase 1-1,0.1,0.6
+Staircase 1-1,0.1,0.61
+Staircase 1-1,0.11,0.61
+Staircase 1-1,0.11,0.63
+Staircase 1-1,0.15,0.63
+Staircase 1-1,0.15,0.64
+Staircase 1-1,0.17,0.64
+Staircase 1-1,0.17,0.66
+Staircase 1-1,0.2,0.66
+Staircase 1-1,0.21,0.67
+Staircase 1-1,0.22,0.67
+Staircase 1-1,0.22,0.68
+Staircase 1-1,0.24,0.68
+Staircase 1-1,0.24,0.69
+Staircase 1-1,0.26,0.69
+Staircase 1-1,0.27,0.7
+Staircase 1-1,0.27,0.71
+Staircase 1-1,0.28,0.71
+Staircase 1-1,0.29,0.72
+Staircase 1-1,0.29,0.73
+Staircase 1-1,0.3,0.73
+Staircase 1-1,0.32,0.73
+Staircase 1-1,0.32,0.74
+Staircase 1-1,0.36,0.74
+Staircase 1-1,0.38,0.74
+Staircase 1-1,0.38,0.75
+Staircase 1-1,0.43,0.75
+Staircase 1-1,0.44,0.76
+Staircase 1-1,0.46,0.76
+Staircase 1-1,0.46,0.77
+Staircase 1-1,0.47,0.77
+Staircase 1-1,0.47,0.78
+Staircase 1-1,0.48,0.78
+Staircase 1-1,0.48,0.79
+Staircase 1-1,0.5,0.81
+Staircase 1-1,0.51,0.81
+Staircase 1-1,0.51,0.83
+Staircase 1-1,0.53,0.83
+Staircase 1-1,0.53,0.85
+Staircase 1-1,0.55,0.87
+Staircase 1-1,0.55,0.88
+Staircase 1-1,0.56,0.88
+Staircase 1-1,0.56,0.89
+Staircase 1-1,0.57,0.89
+Staircase 1-1,0.57,0.9
+Staircase 1-1,0.58,0.9
+Staircase 1-1,0.58,0.91
+Staircase 1-1,0.62,0.91
+Staircase 1-1,0.64,0.92
+Staircase 1-1,0.68,0.92
+Staircase 1-1,0.68,0.93
+Staircase 1-1,0.75,0.93
+Staircase 1-1,0.75,0.94
+Staircase 1-1,0.77,0.94
+Staircase 1-1,0.77,0.96
+Staircase 1-1,0.78,0.97
+Staircase 1-1,0.85,0.97
+Staircase 1-1,0.87,0.97
+Staircase 1-1,0.88,0.97
+Staircase 1-1,0.88,0.99
+Staircase 1-1,0.95,0.99
+Staircase 1-1,0.95,1.0
+Staircase 1-1,0.98,1.0
+Staircase 1-1,1.0,1.0
+Full threshold 4-2,0.0,0.0
+Full threshold 4-2,0.0,0.01
+Full threshold 4-2,0.0,0.03
+Full threshold 4-2,0.0,0.05
+Full threshold 4-2,0.0,0.27
+Full threshold 4-2,0.0,0.29
+Full threshold 4-2,0.0,0.37
+Full threshold 4-2,0.0,0.39
+Full threshold 4-2,0.0,0.43
+Full threshold 4-2,0.0,0.45
+Full threshold 4-2,0.0,0.48
+Full threshold 4-2,0.0,0.5
+Full threshold 4-2,0.01,0.52
+Full threshold 4-2,0.01,0.54
+Full threshold 4-2,0.02,0.55
+Full threshold 4-2,0.02,0.57
+Full threshold 4-2,0.03,0.58
+Full threshold 4-2,0.03,0.59
+Full threshold 4-2,0.05,0.59
+Full threshold 4-2,0.05,0.6
+Full threshold 4-2,0.06,0.6
+Full threshold 4-2,0.07,0.62
+Full threshold 4-2,0.08,0.62
+Full threshold 4-2,0.1,0.66
+Full threshold 4-2,0.11,0.66
+Full threshold 4-2,0.12,0.67
+Full threshold 4-2,0.14,0.67
+Full threshold 4-2,0.17,0.68
+Full threshold 4-2,0.18,0.69
+Full threshold 4-2,0.18,0.71
+Full threshold 4-2,0.18,0.74
+Full threshold 4-2,0.19,0.74
+Full threshold 4-2,0.22,0.74
+Full threshold 4-2,0.24,0.75
+Full threshold 4-2,0.3,0.77
+Full threshold 4-2,0.31,0.77
+Full threshold 4-2,0.33,0.77
+Full threshold 4-2,0.37,0.78
+Full threshold 4-2,0.39,0.81
+Full threshold 4-2,0.45,0.82
+Full threshold 4-2,0.46,0.83
+Full threshold 4-2,0.52,0.84
+Full threshold 4-2,0.52,0.85
+Full threshold 4-2,0.56,0.86
+Full threshold 4-2,0.57,0.87
+Full threshold 4-2,0.63,0.89
+Full threshold 4-2,0.65,0.9
+Full threshold 4-2,0.65,0.91
+Full threshold 4-2,0.67,0.91
+Full threshold 4-2,0.7,0.91
+Full threshold 4-2,0.73,0.92
+Full threshold 4-2,0.77,0.94
+Full threshold 4-2,0.79,0.94
+Full threshold 4-2,0.84,0.95
+Full threshold 4-2,0.85,0.95
+Full threshold 4-2,0.87,0.95
+Full threshold 4-2,0.9,0.96
+Full threshold 4-2,0.93,0.96
+Full threshold 4-2,0.95,0.96
+Full threshold 4-2,0.96,0.97
+Full threshold 4-2,0.96,0.98
+Full threshold 4-2,0.98,0.99
+Full threshold 4-2,0.98,1.0
+Full threshold 4-2,1.0,1.0
+ZEST,0.0,0.0
+ZEST,0.0,0.01
+ZEST,0.0,0.54
+ZEST,0.02,0.54
+ZEST,0.02,0.59
+ZEST,0.05,0.59
+ZEST,0.05,0.63
+ZEST,0.06,0.63
+ZEST,0.06,0.64
+ZEST,0.07,0.64
+ZEST,0.07,0.65
+ZEST,0.08,0.65
+ZEST,0.08,0.66
+ZEST,0.1,0.66
+ZEST,0.1,0.67
+ZEST,0.11,0.67
+ZEST,0.11,0.68
+ZEST,0.13,0.68
+ZEST,0.13,0.69
+ZEST,0.16,0.69
+ZEST,0.16,0.7
+ZEST,0.18,0.7
+ZEST,0.18,0.71
+ZEST,0.23,0.71
+ZEST,0.23,0.72
+ZEST,0.29,0.72
+ZEST,0.29,0.73
+ZEST,0.33,0.73
+ZEST,0.33,0.74
+ZEST,0.34,0.74
+ZEST,0.34,0.77
+ZEST,0.36,0.77
+ZEST,0.36,0.78
+ZEST,0.38,0.78
+ZEST,0.38,0.79
+ZEST,0.39,0.79
+ZEST,0.39,0.8
+ZEST,0.45,0.8
+ZEST,0.45,0.83
+ZEST,0.47,0.83
+ZEST,0.47,0.84
+ZEST,0.49,0.84
+ZEST,0.49,0.85
+ZEST,0.51,0.85
+ZEST,0.51,0.86
+ZEST,0.56,0.86
+ZEST,0.56,0.87
+ZEST,0.57,0.87
+ZEST,0.57,0.88
+ZEST,0.6,0.88
+ZEST,0.6,0.9
+ZEST,0.61,0.9
+ZEST,0.61,0.91
+ZEST,0.65,0.91
+ZEST,0.65,0.92
+ZEST,0.7,0.92
+ZEST,0.7,0.93
+ZEST,0.73,0.93
+ZEST,0.73,0.94
+ZEST,0.79,0.94
+ZEST,0.79,0.95
+ZEST,0.82,0.95
+ZEST,0.82,0.96
+ZEST,0.89,0.96
+ZEST,0.89,0.97
+ZEST,0.9,0.97
+ZEST,0.9,1.0
+ZEST,1.0,1.0
+Primed ZEST,0.0,0.0
+Primed ZEST,0.0,0.01
+Primed ZEST,0.0,0.47
+Primed ZEST,0.01,0.47
+Primed ZEST,0.01,0.54
+Primed ZEST,0.02,0.54
+Primed ZEST,0.02,0.62
+Primed ZEST,0.03,0.62
+Primed ZEST,0.03,0.63
+Primed ZEST,0.04,0.63
+Primed ZEST,0.04,0.69
+Primed ZEST,0.05,0.69
+Primed ZEST,0.05,0.7
+Primed ZEST,0.06,0.7
+Primed ZEST,0.06,0.71
+Primed ZEST,0.09,0.71
+Primed ZEST,0.09,0.72
+Primed ZEST,0.17,0.72
+Primed ZEST,0.17,0.73
+Primed ZEST,0.21,0.73
+Primed ZEST,0.21,0.74
+Primed ZEST,0.23,0.74
+Primed ZEST,0.23,0.77
+Primed ZEST,0.24,0.77
+Primed ZEST,0.24,0.81
+Primed ZEST,0.27,0.81
+Primed ZEST,0.27,0.82
+Primed ZEST,0.3,0.82
+Primed ZEST,0.3,0.83
+Primed ZEST,0.31,0.83
+Primed ZEST,0.31,0.84
+Primed ZEST,0.32,0.84
+Primed ZEST,0.32,0.85
+Primed ZEST,0.35,0.85
+Primed ZEST,0.35,0.86
+Primed ZEST,0.37,0.86
+Primed ZEST,0.37,0.87
+Primed ZEST,0.47,0.87
+Primed ZEST,0.47,0.88
+Primed ZEST,0.53,0.88
+Primed ZEST,0.53,0.89
+Primed ZEST,0.57,0.89
+Primed ZEST,0.57,0.9
+Primed ZEST,0.58,0.9
+Primed ZEST,0.58,0.91
+Primed ZEST,0.63,0.91
+Primed ZEST,0.63,0.92
+Primed ZEST,0.69,0.92
+Primed ZEST,0.69,0.93
+Primed ZEST,0.71,0.93
+Primed ZEST,0.71,0.94
+Primed ZEST,0.74,0.94
+Primed ZEST,0.74,0.95
+Primed ZEST,0.75,0.95
+Primed ZEST,0.75,0.96
+Primed ZEST,0.79,0.96
+Primed ZEST,0.79,0.97
+Primed ZEST,0.81,0.97
+Primed ZEST,0.81,0.99
+Primed ZEST,0.84,0.99
+Primed ZEST,0.84,1.0
+Primed ZEST,1.0,1.0
+Suprathreshold,0.0,0.0
+Suprathreshold,0.0,0.01
+Suprathreshold,0.0,0.04
+Suprathreshold,0.0,0.09
+Suprathreshold,0.0,0.11
+Suprathreshold,0.0,0.13
+Suprathreshold,0.0,0.15
+Suprathreshold,0.0,0.17
+Suprathreshold,0.0,0.2
+Suprathreshold,0.0,0.22
+Suprathreshold,0.0,0.26
+Suprathreshold,0.0,0.29
+Suprathreshold,0.0,0.31
+Suprathreshold,0.0,0.34
+Suprathreshold,0.0,0.36
+Suprathreshold,0.0,0.39
+Suprathreshold,0.0,0.41
+Suprathreshold,0.01,0.45
+Suprathreshold,0.07,0.53
+Suprathreshold,0.25,0.6
+Suprathreshold,0.58,0.85
+Suprathreshold,0.91,0.98
+Suprathreshold,1.0,1.0
+DAVES,0.0,0.0
+DAVES,0.0,0.01
+DAVES,0.0,0.42
+DAVES,0.01,0.42
+DAVES,0.01,0.53
+DAVES,0.02,0.53
+DAVES,0.02,0.6
+DAVES,0.04,0.6
+DAVES,0.04,0.62
+DAVES,0.07,0.62
+DAVES,0.07,0.65
+DAVES,0.08,0.65
+DAVES,0.08,0.67
+DAVES,0.09,0.67
+DAVES,0.09,0.71
+DAVES,0.1,0.71
+DAVES,0.1,0.72
+DAVES,0.11,0.72
+DAVES,0.11,0.73
+DAVES,0.12,0.73
+DAVES,0.12,0.75
+DAVES,0.16,0.75
+DAVES,0.16,0.76
+DAVES,0.18,0.76
+DAVES,0.18,0.78
+DAVES,0.19,0.78
+DAVES,0.19,0.8
+DAVES,0.2,0.8
+DAVES,0.2,0.81
+DAVES,0.22,0.81
+DAVES,0.22,0.82
+DAVES,0.26,0.82
+DAVES,0.26,0.83
+DAVES,0.3,0.83
+DAVES,0.3,0.84
+DAVES,0.39,0.84
+DAVES,0.39,0.85
+DAVES,0.48,0.85
+DAVES,0.48,0.86
+DAVES,0.5,0.86
+DAVES,0.5,0.87
+DAVES,0.54,0.87
+DAVES,0.54,0.88
+DAVES,0.58,0.88
+DAVES,0.58,0.89
+DAVES,0.61,0.89
+DAVES,0.61,0.9
+DAVES,0.72,0.9
+DAVES,0.72,0.92
+DAVES,0.76,0.92
+DAVES,0.76,0.95
+DAVES,0.78,0.95
+DAVES,0.78,0.96
+DAVES,0.82,0.96
+DAVES,0.82,0.97
+DAVES,0.83,0.97
+DAVES,0.83,0.98
+DAVES,0.84,0.98
+DAVES,0.84,0.99
+DAVES,0.94,0.99
+DAVES,0.94,1.0
+DAVES,1.0,1.0
+DAVES + C1,0.0,0.0
+DAVES + C1,0.0,0.01
+DAVES + C1,0.0,0.48
+DAVES + C1,0.01,0.48
+DAVES + C1,0.01,0.64
+DAVES + C1,0.02,0.64
+DAVES + C1,0.02,0.67
+DAVES + C1,0.04,0.67
+DAVES + C1,0.04,0.7
+DAVES + C1,0.11,0.7
+DAVES + C1,0.11,0.71
+DAVES + C1,0.14,0.71
+DAVES + C1,0.14,0.73
+DAVES + C1,0.15,0.73
+DAVES + C1,0.15,0.75
+DAVES + C1,0.17,0.75
+DAVES + C1,0.17,0.78
+DAVES + C1,0.18,0.78
+DAVES + C1,0.18,0.79
+DAVES + C1,0.24,0.79
+DAVES + C1,0.24,0.8
+DAVES + C1,0.34,0.8
+DAVES + C1,0.34,0.81
+DAVES + C1,0.35,0.81
+DAVES + C1,0.35,0.82
+DAVES + C1,0.39,0.82
+DAVES + C1,0.39,0.83
+DAVES + C1,0.4,0.83
+DAVES + C1,0.4,0.85
+DAVES + C1,0.42,0.85
+DAVES + C1,0.42,0.86
+DAVES + C1,0.44,0.86
+DAVES + C1,0.44,0.88
+DAVES + C1,0.47,0.88
+DAVES + C1,0.47,0.89
+DAVES + C1,0.48,0.89
+DAVES + C1,0.48,0.9
+DAVES + C1,0.52,0.9
+DAVES + C1,0.52,0.91
+DAVES + C1,0.53,0.91
+DAVES + C1,0.53,0.92
+DAVES + C1,0.56,0.92
+DAVES + C1,0.56,0.93
+DAVES + C1,0.59,0.93
+DAVES + C1,0.59,0.94
+DAVES + C1,0.67,0.94
+DAVES + C1,0.67,0.95
+DAVES + C1,0.78,0.95
+DAVES + C1,0.78,0.96
+DAVES + C1,0.82,0.96
+DAVES + C1,0.82,0.97
+DAVES + C1,0.89,0.97
+DAVES + C1,0.89,0.98
+DAVES + C1,0.93,0.98
+DAVES + C1,0.93,0.99
+DAVES + C1,0.96,0.99
+DAVES + C1,0.96,1.0
+DAVES + C1,1.0,1.0

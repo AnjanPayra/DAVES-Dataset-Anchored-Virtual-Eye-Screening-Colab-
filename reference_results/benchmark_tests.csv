@@ -1,0 +1,13 @@
+test,comparison,statistic,p,effect,p_holm
+"Friedman, per-eye point RMSE, 6 estimating strategies",all,881.2142857142853,3.0950519198704166e-188,Kendall W = 0.88,
+"Wilcoxon signed-rank, per-eye point RMSE",Staircase 1-1 vs DAVES,8.0,1.6199618565725039e-34,"d_z = 3.72; mean diff 2.58 dB [2.48, 2.68]",8.09980928286252e-34
+"Wilcoxon signed-rank, per-eye point RMSE",Full threshold 4-2 vs DAVES,10.0,1.6694556341697565e-34,"d_z = 3.41; mean diff 1.47 dB [1.40, 1.52]",8.09980928286252e-34
+"Wilcoxon signed-rank, per-eye point RMSE",ZEST vs DAVES,177.0,2.0177275330329784e-33,"d_z = 1.84; mean diff 0.64 dB [0.60, 0.69]",6.053182599098935e-33
+"Wilcoxon signed-rank, per-eye point RMSE",Primed ZEST vs DAVES,4242.0,1.3729964473991855e-12,"d_z = 0.49; mean diff 0.18 dB [0.13, 0.23]",1.3729964473991855e-12
+"Wilcoxon signed-rank, per-eye point RMSE",DAVES + C1 vs DAVES,2391.0,9.164368785066865e-21,"d_z = -0.83; mean diff -0.20 dB [-0.24, -0.17]",1.832873757013373e-20
+"Paired bootstrap, AUC(DAVES) - AUC(comparator)",Staircase 1-1,0.04860000000000009,0.077,"[-0.003, 0.103]",
+"Paired bootstrap, AUC(DAVES) - AUC(comparator)",Full threshold 4-2,0.03124999999999989,0.177,"[-0.012, 0.080]",
+"Paired bootstrap, AUC(DAVES) - AUC(comparator)",ZEST,0.028100000000000014,0.121,"[-0.006, 0.067]",
+"Paired bootstrap, AUC(DAVES) - AUC(comparator)",Primed ZEST,-0.008499999999999952,0.722,"[-0.049, 0.033]",
+"Paired bootstrap, AUC(DAVES) - AUC(comparator)",Suprathreshold,0.09010000000000007,0.001,"[0.035, 0.148]",
+"Paired bootstrap, AUC(DAVES) - AUC(comparator)",DAVES + C1,-0.010800000000000032,0.535,"[-0.041, 0.019]",

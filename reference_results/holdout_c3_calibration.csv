@@ -1,0 +1,2 @@
+mean_se_db,mean_abs_err_db,nominal,actual_coverage,inflation_for_95,spearman_se_abs_err,spearman_p,mean_discard_rate
+0.14484529447697475,0.635991858361577,0.95,0.09,3.268270252885609,0.017382434560864024,0.8069966514861807,0.08046794207979767

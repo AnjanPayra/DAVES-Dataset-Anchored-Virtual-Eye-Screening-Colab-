@@ -1,0 +1,7 @@
+method,caught,missed,cleared,false_alarm
+Staircase 1-1,61,39,90,10
+Full threshold 4-2,66,34,90,10
+ZEST,67,33,90,10
+Primed ZEST,72,28,90,10
+DAVES,72,28,90,10
+DAVES + C1,70,30,90,10

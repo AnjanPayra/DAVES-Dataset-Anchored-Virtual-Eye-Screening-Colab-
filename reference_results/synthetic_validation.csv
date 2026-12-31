@@ -1,0 +1,11 @@
+check,value,z_flag
+"saccade detection ratio (detected/true), typical",1.0784764678456311,2.5
+flag rate: typical,0.0775,2.5
+flag rate: slow saccades,1.0,2.5
+flag rate: noisy fixation,1.0,2.5
+"saccade detection ratio (detected/true), typical",1.0784764678456311,3.5
+flag rate: typical,0.0175,3.5
+flag rate: slow saccades,0.9833333333333333,3.5
+flag rate: noisy fixation,1.0,3.5
+heart rate absolute error (bpm),0.04775597228192794,
+EDA responses recovered (found/true),0.9007506255212678,

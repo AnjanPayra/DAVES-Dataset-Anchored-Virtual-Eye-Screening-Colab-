@@ -1,0 +1,8 @@
+,point_rmse,mean_trials,repeatability_coef,loa_halfwidth,auc,sens_at_95_spec,avg_precision
+Staircase 1-1,6.0,7.0,6.0,6.0,6.0,6.0,6.0
+Full threshold 4-2,5.0,2.0,5.0,4.0,5.0,5.0,5.0
+ZEST,4.0,6.0,4.0,5.0,4.0,3.0,4.0
+Primed ZEST,3.0,3.0,3.0,2.0,2.0,1.0,2.0
+Suprathreshold,,1.0,,,7.0,7.0,7.0
+DAVES,2.0,5.0,2.0,3.0,3.0,4.0,3.0
+DAVES + C1,1.0,4.0,1.0,1.0,1.0,1.0,1.0
