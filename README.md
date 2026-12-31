@@ -25,6 +25,4 @@ Use them for testing only. No result computed from them means anything about rea
 python -m daves.benchmark --data data/demo/alldata_demo.json --per-class 5 --out results/benchmark_demo.csv
 ```
 
-## Your own collection
-Collected gaze, trial and physiology data go in a separate private or governed repository. Do not commit identifiable
-recordings here. The schema the analysis scripts expect is described in the main README, "Using your own gaze data".
+
